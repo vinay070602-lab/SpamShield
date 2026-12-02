@@ -1,0 +1,3 @@
+APP_TITLE = "SpamShield | SMS Detector"
+
+MAX_MESSAGE_LENGTH = 2000
